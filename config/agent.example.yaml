@@ -1,0 +1,111 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - the Inbox Router's own settings.
+#
+# `make setup` copies this file to config/agent.yaml. Edit THAT one. The
+# hotel-wide settings (property, systems, mode) stay in config/hotel.yaml.
+# This agent may be stricter than hotel.yaml, never looser.
+# ---------------------------------------------------------------------------
+
+# This agent never reads the PMS or WhatsApp. It reads email and writes files.
+systems_used: [email, sheets]
+
+# The mailboxes the router reads. Each one is read-only: the router never marks
+# mail as read, never moves it, never deletes it.
+#   name            a short label that shows up in the digest and the report
+#   address         the mailbox address (lower case)
+#   env_prefix      where the password lives in .env. "" uses the plain
+#                   variables (EMAIL_PASSWORD, IMAP_HOST ...). "SALES_" uses
+#                   SALES_EMAIL_PASSWORD, SALES_IMAP_HOST ... and never falls
+#                   back to the plain ones.
+#   default_agents  a hint for the classifier: what this mailbox usually gets
+mailboxes:
+  - {name: reservations, address: reservations@example.com, env_prefix: "",
+     default_agents: [enquiry, changes]}
+  - {name: sales, address: sales@example.com, env_prefix: "SALES_",
+     default_agents: [groups, invoices]}
+  - {name: events, address: events@example.com, env_prefix: "EVENTS_",
+     default_agents: [events]}
+  - {name: info, address: info@example.com, env_prefix: "INFO_",
+     default_agents: [concierge, enquiry]}
+
+router:
+  poll_seconds: 120          # used by `make watch`
+  fetch_limit: 200           # newest unread messages per mailbox per pass
+  first_run_days: 3          # the first pass of a mailbox looks back this many days
+  body_chars: 4000           # how much of the body the classifier reads
+  min_confidence: 0.80       # below this the item goes to the agent as "needs a person"
+  floor_confidence: 0.60     # below this it goes straight to a person
+  digest_hour: 8             # local hour of the morning digest (keep equal to review.digest_hour)
+  digest_second_at: "14:00"  # optional second digest; remove the afternoon job to turn it off
+
+# Mail that stays in the inbox for the team and never reaches an agent.
+ota:
+  sender_domains:            # OTA notices are machine mail on purpose: never ignored
+    - booking.com
+    - expedia.com
+    - expediapartnercentral.com
+    - booking.example.com    # fixtures only
+    - expedia.example.com    # fixtures only
+
+# Bigger than this is a group, not a rate question.
+groups:
+  min_rooms: 5
+  min_guests: 10
+
+# What a person must see. Keyword lists are case-insensitive regular expressions.
+needs_person:
+  human_only:                # always go to a person, no agent drafts anything
+    legal: '\b(lawyer|attorney|solicitor|legal action|sue you|suing|lawsuit|court case|take you to court|ombudsman)\b'
+    safety: '\b(injur(y|ed)|hospital|ambulance|food poisoning|fire|unsafe|assault|stolen|theft)\b'
+    staff_complaint: '\b(rude|unprofessional|disrespectful|insulted|harass\w*)\b.{0,60}\b(staff|receptionist|manager|waiter|housekeeper|employee)\b|\b(staff|receptionist|manager|waiter|housekeeper|employee)\b.{0,60}\b(rude|unprofessional|disrespectful|insulted|harass\w*)\b'
+    press: '\b(journalist|reporter|press enquiry|media enquiry|newspaper|tv station)\b'
+    data_request: '\b(gdpr|data protection|right to erasure|delete my data|subject access request|data subject)\b'
+    chargeback: '\b(chargeback|dispute the charge|card dispute|disputed charge|dispute with my bank|bank dispute)\b'
+    emergency: '\b(passed away|death in the family|medical emergency|funeral)\b'
+  with_draft:                # an agent drafts, a person decides
+    refund_policy: '\b(refund|reimburse\w*|compensation|waive\w*|free of charge cancel\w*|outside (of )?the (cancellation )?policy)\b'
+  staff_addresses: []        # extra hotel addresses that count as "a person is already on it"
+
+# Where the files go. Every Inbox Engine repo reads the same block.
+handoff:
+  dir: ../inbox-handoff      # shared folder; relative paths resolve from the repo root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# The router is the intake, so it has no intake mode. These keys exist so the
+# block reads the same in all nine repos.
+intake:
+  mode: imap
+  gate_confidence: 0.80
+
+# The morning digest to the hotel's own team (the only message this agent can send).
+digest:
+  send: false                # true + mode: live sends it to contacts.escalation_email
+  export_dir: data/exports
+
+# Every recurring job. `make schedule ARGS="--all"` prints one snippet each.
+schedule:
+  route:
+    command: tools/run.py --once
+    cadence: "*/2 * * * *"
+  reap:
+    command: tools/run.py --reap-only
+    cadence: every-5-min
+  digest:
+    command: tools/digest.py --kind morning
+    hour_from: router.digest_hour
+  digest_afternoon:
+    command: tools/digest.py --kind afternoon
+    at: "14:00"
+
+# Where an intent goes. The defaults are in tools/handoff.py (INTENT_AGENT). Uncomment to change one.
+# agent_map:
+#   general_question: human    # a hotel that runs front-desk-ai can map it there once that repo
+#                              # reads the handoff folder (it does not yet)
+
+llm:
+  effort: low                # classifying is the easy part of the day

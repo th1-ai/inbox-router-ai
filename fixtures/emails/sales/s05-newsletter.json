@@ -1,0 +1,18 @@
+{
+  "id": "s05-newsletter",
+  "message_id": "<s05-0602@mail.example.com>",
+  "thread_id": "<s05-0602@mail.example.com>",
+  "from": "news@hospitalitydigest.example.com",
+  "from_name": "Hospitality Digest",
+  "to": [
+    "sales@example.com"
+  ],
+  "cc": [],
+  "subject": "This week in hotel tech",
+  "body": "Ten tools every hotel manager should try. Unsubscribe at any time.",
+  "received_at": "2026-06-02T13:00:00Z",
+  "headers": {
+    "List-Unsubscribe": "<https://hospitalitydigest.example.com/unsub>",
+    "Precedence": ""
+  }
+}

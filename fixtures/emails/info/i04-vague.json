@@ -1,0 +1,14 @@
+{
+  "id": "i04-vague",
+  "message_id": "<i04-0602@mail.example.com>",
+  "thread_id": "<i04-0602@mail.example.com>",
+  "from": "sam.carter@example.com",
+  "from_name": "Sam Carter",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Question",
+  "body": "Hi, I have a question about my thing from before. Can someone call me?\n\nSam",
+  "received_at": "2026-06-02T11:20:00Z"
+}

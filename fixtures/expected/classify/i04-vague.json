@@ -1,0 +1,10 @@
+{
+  "intent": "general_question",
+  "confidence": 0.45,
+  "needs_person": true,
+  "reasons": [
+    "the email does not say what it is about"
+  ],
+  "secondary_intents": [],
+  "language": "en"
+}

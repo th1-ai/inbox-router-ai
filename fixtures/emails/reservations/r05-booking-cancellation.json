@@ -1,0 +1,18 @@
+{
+  "id": "r05-booking-cancellation",
+  "message_id": "<r05-0602@mail.example.com>",
+  "thread_id": "<r05-0602@mail.example.com>",
+  "from": "noreply@booking.example.com",
+  "from_name": "Booking.com",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Booking.com: reservation 4417720031 was cancelled",
+  "body": "The guest has cancelled reservation 4417720031 (arrival 18 June, 2 nights, Deluxe Double). Free cancellation applied. No charge to the property.",
+  "received_at": "2026-06-02T09:30:00Z",
+  "headers": {
+    "Auto-Submitted": "auto-generated",
+    "List-Unsubscribe": "<mailto:unsub@booking.example.com>"
+  }
+}

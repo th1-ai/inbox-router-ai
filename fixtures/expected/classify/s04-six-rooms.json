@@ -1,0 +1,15 @@
+{
+  "intent": "rate_availability",
+  "confidence": 0.9,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "rooms": 6,
+    "guests": 12,
+    "nights": 2,
+    "check_in": "2026-08-09",
+    "check_out": "2026-08-11"
+  }
+}

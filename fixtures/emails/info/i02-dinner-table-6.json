@@ -1,0 +1,14 @@
+{
+  "id": "i02-dinner-table-6",
+  "message_id": "<i02-0602@mail.example.com>",
+  "thread_id": "<i02-0602@mail.example.com>",
+  "from": "marco.rinaldi@example.com",
+  "from_name": "Marco Rinaldi",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Dinner table for 6 on arrival night",
+  "body": "Hello, could you reserve a table for six at your restaurant at 8 pm on 21 June, the night we arrive? One guest is vegetarian.\n\nMarco",
+  "received_at": "2026-06-02T10:40:00Z"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "e02-meeting-rooms",
+  "message_id": "<e02-0602@mail.example.com>",
+  "thread_id": "<e02-0602@mail.example.com>",
+  "from": "victor.osei@example.com",
+  "from_name": "Victor Osei",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "subject": "Two meeting rooms in March",
+  "body": "Good afternoon, we need two meeting rooms for 15 people on 10 and 11 March, with coffee breaks. Please send availability and prices.\n\nVictor Osei",
+  "received_at": "2026-06-02T14:05:00Z"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "i03-vip-anniversary",
+  "message_id": "<i03-0602@mail.example.com>",
+  "thread_id": "<i03-0602@mail.example.com>",
+  "from": "margaret.okafor@example.com",
+  "from_name": "Margaret Okafor",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Our anniversary stay",
+  "body": "Dear team, we return on 6 July for our anniversary. Could you arrange flowers in the room and a quiet table for two on the first evening? Thank you as always.\n\nMargaret",
+  "received_at": "2026-06-02T11:00:00Z"
+}

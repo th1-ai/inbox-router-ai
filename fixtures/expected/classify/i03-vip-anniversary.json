@@ -1,0 +1,10 @@
+{
+  "intent": "special_occasion",
+  "confidence": 0.94,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [
+    "table_booking"
+  ],
+  "language": "en"
+}

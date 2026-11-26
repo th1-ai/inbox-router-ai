@@ -1,0 +1,14 @@
+{
+  "id": "i07-own-copy",
+  "message_id": "<i07-0602@mail.example.com>",
+  "thread_id": "<i07-0602@mail.example.com>",
+  "from": "reservations@example.com",
+  "from_name": "The Marlow House Reservations",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Copy: reply sent to Dana Whitfield",
+  "body": "This is an internal copy of a reply that went out to a guest.",
+  "received_at": "2026-06-02T12:10:00Z"
+}

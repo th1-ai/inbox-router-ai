@@ -1,0 +1,14 @@
+{
+  "id": "i05-unsure-rate-or-change",
+  "message_id": "<i05-0602@mail.example.com>",
+  "thread_id": "<i05-0602@mail.example.com>",
+  "from": "nia.walker@example.com",
+  "from_name": "Nia Walker",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Staying with you in July",
+  "body": "Hello, we are booked for early July but might add a night at the start. If there is room, what would the extra night cost?\n\nNia",
+  "received_at": "2026-06-02T11:35:00Z"
+}

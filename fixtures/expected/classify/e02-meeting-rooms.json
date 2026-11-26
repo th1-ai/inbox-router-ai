@@ -1,0 +1,12 @@
+{
+  "intent": "event_meeting",
+  "confidence": 0.92,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "guests": 15,
+    "event_type": "meeting"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "r08-quote-reply",
+  "message_id": "<r08-0603@mail.example.com>",
+  "thread_id": "<r08-0603@mail.example.com>",
+  "from": "dana.whitfield@example.com",
+  "from_name": "Dana Whitfield",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Re: Your quote for 12-15 June [Q-ENQ-20260602-0007]",
+  "body": "Thank you for the quote. Could you hold the Deluxe room until Friday? We will confirm then.\n\nDana",
+  "received_at": "2026-06-03T07:15:00Z"
+}

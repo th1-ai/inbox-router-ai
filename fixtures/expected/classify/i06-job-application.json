@@ -1,0 +1,8 @@
+{
+  "intent": "job_application",
+  "confidence": 0.96,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en"
+}

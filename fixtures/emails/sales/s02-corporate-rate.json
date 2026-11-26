@@ -1,0 +1,14 @@
+{
+  "id": "s02-corporate-rate",
+  "message_id": "<s02-0602@mail.example.com>",
+  "thread_id": "<s02-0602@mail.example.com>",
+  "from": "mei.tanaka@example.com",
+  "from_name": "Mei Tanaka",
+  "to": [
+    "sales@example.com"
+  ],
+  "cc": [],
+  "subject": "Corporate rate for 40 nights a year",
+  "body": "Hi, our company expects about 40 room nights at your hotel across the year. Do you offer a corporate rate with a guaranteed discount?\n\nMei Tanaka, Procurement, Tanaka Logistics",
+  "received_at": "2026-06-02T11:10:00Z"
+}

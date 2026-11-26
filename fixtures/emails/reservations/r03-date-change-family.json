@@ -1,0 +1,14 @@
+{
+  "id": "r03-date-change-family",
+  "message_id": "<r03-0602@mail.example.com>",
+  "thread_id": "<r03-0602@mail.example.com>",
+  "from": "priya.nair@example.com",
+  "from_name": "Priya Nair",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Change our dates, booking MH-48213",
+  "body": "Hello, we are a family of four and our flight moved. Can we change booking MH-48213 from 3-6 July to 5-8 July? Same room please.\n\nPriya Nair",
+  "received_at": "2026-06-02T09:05:03Z"
+}

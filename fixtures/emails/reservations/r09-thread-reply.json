@@ -1,0 +1,16 @@
+{
+  "id": "r09-thread-reply",
+  "message_id": "<r09-0603@mail.example.com>",
+  "thread_id": "<g4@mail.example.com>",
+  "from": "amara.eze@example.com",
+  "from_name": "Amara Eze",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Re: Group rate proposal for the Eze family reunion",
+  "body": "Thanks for the proposal. Two of the rooms need to be on the ground floor. Is that possible?\n\nAmara",
+  "received_at": "2026-06-03T07:40:00Z",
+  "in_reply_to": "<g4@mail.example.com>",
+  "references": "<g4@mail.example.com>"
+}

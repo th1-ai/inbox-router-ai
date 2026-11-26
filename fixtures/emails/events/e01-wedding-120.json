@@ -1,0 +1,14 @@
+{
+  "id": "e01-wedding-120",
+  "message_id": "<e01-0602@mail.example.com>",
+  "thread_id": "<e01-0602@mail.example.com>",
+  "from": "grace.holloway@example.com",
+  "from_name": "Grace Holloway",
+  "to": [
+    "events@example.com"
+  ],
+  "cc": [],
+  "subject": "Wedding enquiry, 120 guests, September",
+  "body": "Hello, we are planning our wedding for Saturday 19 September with about 120 guests, a ceremony in the garden and a dinner. Are you available? What would it cost?\n\nGrace and Daniel",
+  "received_at": "2026-06-02T09:10:00Z"
+}

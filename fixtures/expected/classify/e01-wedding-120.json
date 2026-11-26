@@ -1,0 +1,13 @@
+{
+  "intent": "event_wedding",
+  "confidence": 0.95,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "guests": 120,
+    "check_in": "2026-09-19",
+    "event_type": "wedding"
+  }
+}

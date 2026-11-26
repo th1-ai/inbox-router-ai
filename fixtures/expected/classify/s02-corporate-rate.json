@@ -1,0 +1,11 @@
+{
+  "intent": "corporate_rate",
+  "confidence": 0.9,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "nights": 40
+  }
+}

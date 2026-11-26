@@ -1,0 +1,14 @@
+{
+  "id": "i08-refund-request",
+  "message_id": "<i08-0602@mail.example.com>",
+  "thread_id": "<i08-0602@mail.example.com>",
+  "from": "hugh.bellamy@example.com",
+  "from_name": "Hugh Bellamy",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Cancel my booking and refund please",
+  "body": "Hello, I need to cancel booking MH-49920 for next week because of a family illness. It is a non-refundable rate, but I would like a full refund as an exception. Please let me know.\n\nHugh Bellamy",
+  "received_at": "2026-06-02T12:40:00Z"
+}

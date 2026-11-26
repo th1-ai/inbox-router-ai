@@ -1,0 +1,11 @@
+{
+  "intent": "late_checkout",
+  "confidence": 0.89,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "reservation_ref": "MH-50177"
+  }
+}

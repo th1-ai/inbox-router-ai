@@ -1,0 +1,14 @@
+{
+  "id": "r07-german-guest",
+  "message_id": "<r07-0602@mail.example.com>",
+  "thread_id": "<r07-0602@mail.example.com>",
+  "from": "klaus.brandt@example.com",
+  "from_name": "Klaus Brandt",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Zimmerpreise im August",
+  "body": "Guten Tag, wir moechten im August fuer fuenf Naechte bei Ihnen wohnen, zwei Erwachsene, ein Zimmer. Was kostet ein Doppelzimmer pro Nacht? Vielen Dank, Klaus Brandt",
+  "received_at": "2026-06-02T10:02:31Z"
+}

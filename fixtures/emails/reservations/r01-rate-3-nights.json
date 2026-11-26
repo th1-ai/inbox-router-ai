@@ -1,0 +1,14 @@
+{
+  "id": "r01-rate-3-nights",
+  "message_id": "<r01-0602@mail.example.com>",
+  "thread_id": "<r01-0602@mail.example.com>",
+  "from": "dana.whitfield@example.com",
+  "from_name": "Dana Whitfield",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Rates for 3 nights in June",
+  "body": "Hello,\n\nWe would like to stay from 12 to 15 June, two adults, one room. What do you charge for a Deluxe room, and is breakfast included?\n\nThank you,\nDana Whitfield",
+  "received_at": "2026-06-02T08:11:40Z"
+}

@@ -1,0 +1,12 @@
+{
+  "intent": "transfer",
+  "confidence": 0.93,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [],
+  "language": "en",
+  "facts": {
+    "guests": 3,
+    "reservation_ref": "MH-51002"
+  }
+}

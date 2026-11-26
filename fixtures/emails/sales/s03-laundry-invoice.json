@@ -1,0 +1,21 @@
+{
+  "id": "s03-laundry-invoice",
+  "message_id": "<s03-0602@mail.example.com>",
+  "thread_id": "<s03-0602@mail.example.com>",
+  "from": "billing@harborlinen.example.com",
+  "from_name": "Harbor Linen Co",
+  "to": [
+    "sales@example.com"
+  ],
+  "cc": [],
+  "subject": "Invoice INV-2041 for May linen service",
+  "body": "Hello,\n\nPlease find attached invoice INV-2041 for the May linen and towel service. Payment terms: 30 days.\n\nHarbor Linen Co accounts",
+  "received_at": "2026-06-02T12:00:00Z",
+  "attachments": [
+    {
+      "filename": "INV-2041.pdf",
+      "content_type": "application/pdf",
+      "text": "%PDF-1.4\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>\nendobj\n4 0 obj\n<< /Length 473 >>\nstream\nBT\n/F1 11 Tf\n14 TL\n72 740 Td\n(Harbor Linen Co) Tj T*\n(INVOICE) Tj T*\n() Tj T*\n(Invoice number: INV-2041) Tj T*\n(Invoice date: 2026-06-01) Tj T*\n(Due date: 2026-06-30) Tj T*\n(Bill to: The Marlow House, 1 Example Street) Tj T*\n() Tj T*\n(Linen and towel service, May          $1,104.50) Tj T*\n(Delivery fee                            $100.00) Tj T*\n() Tj T*\n(Total due: $1,204.50) Tj T*\n() Tj T*\n(Remit to: IBAN GB82 WEST 1234 5698 7654 32) Tj T*\n(Tax ID: 12-3456789) Tj T*\nET\nendstream\nendobj\n5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\nxref\n0 6\n0000000000 65535 f \n0000000009 00000 n \n0000000058 00000 n \n0000000115 00000 n \n0000000241 00000 n \n0000000765 00000 n \ntrailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n835\n%%EOF\n"
+    }
+  ]
+}

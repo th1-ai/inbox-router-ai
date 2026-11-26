@@ -1,0 +1,14 @@
+{
+  "id": "r11-staff-complaint",
+  "message_id": "<r11-0603@mail.example.com>",
+  "thread_id": "<r11-0603@mail.example.com>",
+  "from": "helen.marsh@example.com",
+  "from_name": "Helen Marsh",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Complaint about the front desk",
+  "body": "I stayed with you last weekend and the receptionist on Saturday night was extremely rude to my husband and me. I want this to reach the manager.\n\nHelen Marsh",
+  "received_at": "2026-06-03T08:20:00Z"
+}

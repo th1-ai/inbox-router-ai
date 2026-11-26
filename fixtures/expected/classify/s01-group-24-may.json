@@ -1,0 +1,17 @@
+{
+  "intent": "group_booking",
+  "confidence": 0.94,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [
+    "event_meeting"
+  ],
+  "language": "en",
+  "facts": {
+    "rooms": 12,
+    "guests": 24,
+    "nights": 3,
+    "check_in": "2026-05-17",
+    "check_out": "2026-05-20"
+  }
+}

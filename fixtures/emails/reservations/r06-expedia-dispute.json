@@ -1,0 +1,17 @@
+{
+  "id": "r06-expedia-dispute",
+  "message_id": "<r06-0602@mail.example.com>",
+  "thread_id": "<r06-0602@mail.example.com>",
+  "from": "partnerreply@expedia.example.com",
+  "from_name": "Expedia Partner Central",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Expedia guest disputes a charge for reservation 7720915532",
+  "body": "The guest on reservation 7720915532 says they were charged twice and has opened a dispute with their card issuer. Please review the folio and respond in Partner Central within 72 hours.",
+  "received_at": "2026-06-02T09:48:19Z",
+  "headers": {
+    "Auto-Submitted": "auto-generated"
+  }
+}

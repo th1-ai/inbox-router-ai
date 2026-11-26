@@ -1,0 +1,14 @@
+{
+  "id": "s01-group-24-may",
+  "message_id": "<s01-0602@mail.example.com>",
+  "thread_id": "<s01-0602@mail.example.com>",
+  "from": "jordan.fields@example.com",
+  "from_name": "Jordan Fields",
+  "to": [
+    "sales@example.com"
+  ],
+  "cc": [],
+  "subject": "Group stay for 24 people in May",
+  "body": "Hello, I organise a regional sales retreat for 24 people, 12 rooms, arriving Sunday 17 May and leaving Wednesday 20 May. We need a meeting room too. What can you offer?\n\nJordan Fields, Fields Consulting",
+  "received_at": "2026-06-02T08:50:00Z"
+}

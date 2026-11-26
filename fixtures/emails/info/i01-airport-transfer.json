@@ -1,0 +1,14 @@
+{
+  "id": "i01-airport-transfer",
+  "message_id": "<i01-0602@mail.example.com>",
+  "thread_id": "<i01-0602@mail.example.com>",
+  "from": "lena.fischer@example.com",
+  "from_name": "Lena Fischer",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Airport transfer on Friday",
+  "body": "Hi, we arrive Friday at 14:30 on flight BA 214. Can you arrange a car from the airport for three people with luggage? Booking MH-51002.\n\nLena",
+  "received_at": "2026-06-02T08:30:00Z"
+}

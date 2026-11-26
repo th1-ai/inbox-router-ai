@@ -1,0 +1,14 @@
+{
+  "id": "r02-weekend-rate",
+  "message_id": "<r02-0602@mail.example.com>",
+  "thread_id": "<r02-0602@mail.example.com>",
+  "from": "tomas.lindqvist@example.com",
+  "from_name": "Tomas Lindqvist",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Weekend rate question",
+  "body": "Hi, what is your best rate for a Saturday night next month? Just me, one room. Do you have a Junior Suite free?\n\nTomas",
+  "received_at": "2026-06-02T08:41:12Z"
+}

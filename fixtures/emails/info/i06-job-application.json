@@ -1,0 +1,14 @@
+{
+  "id": "i06-job-application",
+  "message_id": "<i06-0602@mail.example.com>",
+  "thread_id": "<i06-0602@mail.example.com>",
+  "from": "tyrone.banks@example.com",
+  "from_name": "Tyrone Banks",
+  "to": [
+    "info@example.com"
+  ],
+  "cc": [],
+  "subject": "Application: night receptionist",
+  "body": "Dear hiring manager, I would like to apply for the night receptionist role. My CV is below. I have five years of experience in hotels.\n\nTyrone Banks",
+  "received_at": "2026-06-02T11:50:00Z"
+}

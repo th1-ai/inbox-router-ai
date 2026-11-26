@@ -1,0 +1,14 @@
+{
+  "id": "s04-six-rooms",
+  "message_id": "<s04-0602@mail.example.com>",
+  "thread_id": "<s04-0602@mail.example.com>",
+  "from": "ruth.abbott@example.com",
+  "from_name": "Ruth Abbott",
+  "to": [
+    "sales@example.com"
+  ],
+  "cc": [],
+  "subject": "Rooms for a wedding party",
+  "body": "Hi, we are looking for 6 rooms for two nights, 9 and 10 August, for family attending a wedding nearby. What are your rates?\n\nRuth",
+  "received_at": "2026-06-02T12:30:00Z"
+}

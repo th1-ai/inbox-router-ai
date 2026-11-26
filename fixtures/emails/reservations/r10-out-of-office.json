@@ -1,0 +1,17 @@
+{
+  "id": "r10-out-of-office",
+  "message_id": "<r10-0603@mail.example.com>",
+  "thread_id": "<r10-0603@mail.example.com>",
+  "from": "carlos.mendes@example.com",
+  "from_name": "Carlos Mendes",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Out of office: Re: Your quote",
+  "body": "I am out of the office until 20 June with limited access to email. For urgent matters please call my colleague.",
+  "received_at": "2026-06-03T08:00:00Z",
+  "headers": {
+    "Auto-Submitted": "auto-replied"
+  }
+}

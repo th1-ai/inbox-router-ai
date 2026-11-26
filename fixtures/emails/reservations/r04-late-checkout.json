@@ -1,0 +1,14 @@
+{
+  "id": "r04-late-checkout",
+  "message_id": "<r04-0602@mail.example.com>",
+  "thread_id": "<r04-0602@mail.example.com>",
+  "from": "owen.pritchard@example.com",
+  "from_name": "Owen Pritchard",
+  "to": [
+    "reservations@example.com"
+  ],
+  "cc": [],
+  "subject": "Late check-out on Sunday?",
+  "body": "Good morning. Our flight leaves late on Sunday. Could we keep the room until 3 pm? Booking MH-50177.\n\nOwen",
+  "received_at": "2026-06-02T09:22:48Z"
+}

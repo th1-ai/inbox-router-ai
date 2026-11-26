@@ -1,0 +1,14 @@
+{
+  "intent": "rate_availability",
+  "confidence": 0.72,
+  "needs_person": false,
+  "reasons": [],
+  "secondary_intents": [
+    "date_change"
+  ],
+  "language": "en",
+  "facts": {
+    "rooms": 1,
+    "nights": 1
+  }
+}
